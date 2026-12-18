@@ -6,7 +6,7 @@
 
 Yazıcını yönet, modelini çiz, dilimle, bas ve telefonundan izle. Hepsi tek panelde, tamamen Türkçe.
 
-[![İndir](https://img.shields.io/badge/İndir-Son%20sürüm-e8632b?style=for-the-badge)](https://github.com/iyo123jd/iyotek-panel/releases/latest)
+[![İndir](https://img.shields.io/badge/İndir-Son%20sürüm-e8632b?style=for-the-badge)](https://github.com/iyotek/iyotek-panel/releases/latest)
 [![Beta](https://img.shields.io/badge/Beta-ücretsiz%20lisans-2ea44f?style=for-the-badge)](#-beta-dönemi-ücretsiz-lisans)
 [![Türkiye](https://img.shields.io/badge/Türkiye'de-geliştirildi-e30a17?style=for-the-badge)](#-neden-iyotek)
 
@@ -14,7 +14,7 @@ Yazıcını yönet, modelini çiz, dilimle, bas ve telefonundan izle. Hepsi tek 
 ![Android](https://img.shields.io/badge/Android-uygulama-3DDC84?style=flat-square)
 ![Sürüm](https://img.shields.io/badge/sürüm-0.7.00%20Beta-555?style=flat-square)
 
-**[⬇ İndir](https://github.com/iyo123jd/iyotek-panel/releases/latest)** · **[iyotek.xyz](https://iyotek.xyz)** · **[Sorun bildir](https://github.com/iyo123jd/iyotek-panel/issues)**
+**[⬇ İndir](https://github.com/iyotek/iyotek-panel/releases/latest)** · **[iyotek.xyz](https://iyotek.xyz)** · **[Sorun bildir](https://github.com/iyotek/iyotek-panel/issues)**
 
 </div>
 
@@ -34,7 +34,7 @@ Türkiye'de 3D baskı yapan herkes yıllardır yabancı programlarla, İngilizce
 
 ## ⬇ İndir ve kur
 
-👉 **[Son sürümü indir](https://github.com/iyo123jd/iyotek-panel/releases/latest)**
+👉 **[Son sürümü indir](https://github.com/iyotek/iyotek-panel/releases/latest)**
 
 | Dosya | Ne işe yarar |
 |---|---|
@@ -167,7 +167,7 @@ IYOTEK Panel bilgisayarında çalışır. Modellerin, yazıcı erişim bilgileri
 
 IYOTEK Panel şu anda **beta** aşamasında. **Tam sürüm çıkana kadar isteyen herkese ücretsiz lisans** veriyoruz; takipçilerimize de ücretsiz.
 
-Beta sürecinde bulduğun her hata ve önerin Türkiye'nin kendi 3D baskı yazılımını büyütüyor. **[Issues](https://github.com/iyo123jd/iyotek-panel/issues)** sekmesinden yazabilirsin.
+Beta sürecinde bulduğun her hata ve önerin Türkiye'nin kendi 3D baskı yazılımını büyütüyor. **[Issues](https://github.com/iyotek/iyotek-panel/issues)** sekmesinden yazabilirsin.
 
 ---
 
