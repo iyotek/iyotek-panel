@@ -12,11 +12,25 @@ Yazıcını yönet, modelini çiz, dilimle, bas ve telefonundan izle. Hepsi tek 
 
 ![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011-0078D6?style=flat-square)
 ![Android](https://img.shields.io/badge/Android-uygulama-3DDC84?style=flat-square)
-![Sürüm](https://img.shields.io/badge/sürüm-0.7.00%20Beta-555?style=flat-square)
+![Linux](https://img.shields.io/badge/Linux-yalnız%20ekran-FCC624?style=flat-square)
+![Sürüm](https://img.shields.io/badge/sürüm-0.8.0%20Beta-555?style=flat-square)
 
 **[⬇ İndir](https://github.com/iyotek/iyotek-panel/releases/latest)** · **[iyotek.xyz](https://iyotek.xyz)** · **[Sorun bildir](https://github.com/iyotek/iyotek-panel/issues)**
 
 </div>
+
+> 🎁 **Takipçilere hediye:** Instagram'da [iyotek_3d](https://www.instagram.com/iyotek_3d/) sayfasını takip eden test kullanıcılarına **tam sürüm ücretsiz** verilecek.
+
+---
+
+## 🆕 0.8.0 ile gelenler
+
+- **Dekor tasarla:** vazo, saksı, lamba, fener... Noktaları sürükleyerek kendi biçimini ver, 34 desenden biriyle kapla.
+- **Figür atölyesi:** kedi, dinozor, kelebek ya da kendi çizdiğin figürle telefon standı, kablo düzenleyici, kalemlik, askı ve anahtarlık.
+- **Elektronik ve robot:** Arduino, ESP32 ve Raspberry Pi kutuları, motor tutucular, pil yuvası, tekerlek ve şasi. Toplam 80 hazır model.
+- **Sanal yazıcı:** dilimi basmadan önce dener ve 100 üzerinden puan verir (tahmindir).
+- **Üretim:** iş emri, maliyet, kâr, fire, stok ve rapor. Sıradaki baskı yalnız sen tablanın boş olduğunu onaylayınca başlar.
+- **Sade arayüz:** beş menü, her sayfada tek ana düğme.
 
 ---
 
@@ -38,8 +52,9 @@ Türkiye'de 3D baskı yapan herkes yıllardır yabancı programlarla, İngilizce
 
 | Dosya | Ne işe yarar |
 |---|---|
-| `IYOTEK Panel 0.7.00 Deneme Kurulum.exe` | Windows kurulumu. Dilimleyici içinde gelir, ayrıca program kurman gerekmez. |
-| `IYOTEK Panel 0.7.00 Deneme.apk` | Android uygulaması. Paneli telefondan açar ve bildirim gönderir. |
+| `IYOTEK.Panel.0.8.0.Deneme.Kurulum.exe` | Windows kurulumu. Dilimleyici içinde gelir, ayrıca program kurman gerekmez. |
+| `IYOTEK.Panel.0.8.0.Deneme.apk` | Android uygulaması. Paneli telefondan açar ve bildirim gönderir. |
+| `IYOTEK.Panel.0.8.0.Linux.Ekran.tar.gz` | Linux bilgisayarı ana bilgisayarın ekranı yapar; kendi başına dilimlemez. |
 
 1. Windows kurulumunu indir ve çalıştır. *"Bilinmeyen yayıncı" uyarısı çıkarsa **Ek bilgi → Yine de çalıştır**.*
 2. Panel tarayıcında `http://localhost:5000` adresinde açılır.
@@ -109,7 +124,7 @@ Basit parçalar için başka bir programa gerek yok. **Çiz** sayfası Tinkercad
 - **Negatif parça:** delik ve oyuk açma; çizimi tek parça katı hâline getirme
 - **Tolerans:** Sıkı / Normal / Gevşek geçme ve geçme testi parçası
 - **Yüzey deseni:** pütürlü, dalgalı ve hücreli yüzeyler
-- Sekiz hazır şablon, parça kütüphanesi ve tek tuşla **Dilimleyiciye gönder**
+- 80 hazır model, parça kütüphanesi ve tek tuşla **Dilimleyiciye gönder**
 
 ### 🛠️ Model araçları
 - **Onar:** delikleri kapatır, ters dönmüş yüzleri düzeltir
@@ -166,6 +181,8 @@ IYOTEK Panel bilgisayarında çalışır. Modellerin, yazıcı erişim bilgileri
 ## 🎁 Beta dönemi: ücretsiz lisans
 
 IYOTEK Panel şu anda **beta** aşamasında. **Tam sürüm çıkana kadar isteyen herkese ücretsiz lisans** veriyoruz; takipçilerimize de ücretsiz.
+
+İlk 60 gün cihaz sınırı yoktur. Sonrasında ücretsiz planda 1 bilgisayar, 1 telefon ve 2 yazıcı kullanılır; fazlası silinmez, bekler.
 
 Beta sürecinde bulduğun her hata ve önerin Türkiye'nin kendi 3D baskı yazılımını büyütüyor. **[Issues](https://github.com/iyotek/iyotek-panel/issues)** sekmesinden yazabilirsin.
 
