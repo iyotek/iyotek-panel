@@ -13,7 +13,7 @@ Yazıcını yönet, modelini çiz, dilimle, bas ve telefonundan izle. Hepsi tek 
 ![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011-0078D6?style=flat-square)
 ![Android](https://img.shields.io/badge/Android-uygulama-3DDC84?style=flat-square)
 ![Linux](https://img.shields.io/badge/Linux-yalnız%20ekran-FCC624?style=flat-square)
-![Sürüm](https://img.shields.io/badge/sürüm-0.8.0%20Beta-555?style=flat-square)
+![Sürüm](https://img.shields.io/badge/sürüm-0.8.1%20Beta-555?style=flat-square)
 
 **[⬇ İndir](https://github.com/iyotek/iyotek-panel/releases/latest)** · **[iyotek.xyz](https://iyotek.xyz)** · **[Sorun bildir](https://github.com/iyotek/iyotek-panel/issues)**
 
@@ -22,6 +22,12 @@ Yazıcını yönet, modelini çiz, dilimle, bas ve telefonundan izle. Hepsi tek 
 > 🎁 **Takipçilere hediye:** Instagram'da [iyotek_3d](https://www.instagram.com/iyotek_3d/) sayfasını takip eden test kullanıcılarına **tam sürüm ücretsiz** verilecek.
 
 ---
+
+## 🛠 0.8.1 düzeltmeleri
+
+- **Destek uyarısı:** sanal yazıcı altı boş kalan ve havada başlayan yerleri artık bulur, baskıdan önce uyarır.
+- **Renkler ve kule:** çok renkli çizimler kendi renkleriyle görünür, renk kulesi modelden uzağa, arka kenara konur.
+- **Profil:** son kullandığın profil kendiliğinden seçilir.
 
 ## 🆕 0.8.0 ile gelenler
 
@@ -52,7 +58,7 @@ Türkiye'de 3D baskı yapan herkes yıllardır yabancı programlarla, İngilizce
 
 | Dosya | Ne işe yarar |
 |---|---|
-| `IYOTEK.Panel.0.8.0.Deneme.Kurulum.exe` | Windows kurulumu. Dilimleyici içinde gelir, ayrıca program kurman gerekmez. |
+| `IYOTEK.Panel.0.8.1.Deneme.Kurulum.exe` | Windows kurulumu. Dilimleyici içinde gelir, ayrıca program kurman gerekmez. |
 | `IYOTEK.Panel.0.8.0.Deneme.apk` | Android uygulaması. Paneli telefondan açar ve bildirim gönderir. |
 | `IYOTEK.Panel.0.8.0.Linux.Ekran.tar.gz` | Linux bilgisayarı ana bilgisayarın ekranı yapar; kendi başına dilimlemez. |
 
